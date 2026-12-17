@@ -1,65 +1,5 @@
 {
   "seen": {
-    "https://crowdworks.jp/public/jobs/13646708": {
-      "title": "⭐【AWS】製造業向けAIプロトタイプ開発PoC業務案件⭐",
-      "keyword": "全体新着",
-      "priority": "高",
-      "notified_at": "2026-12-07T03:58:48+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13646699": {
-      "title": "⭐【Python】AI音声ヒアリング連携PoC開発業務案件⭐",
-      "keyword": "全体新着",
-      "priority": "高",
-      "notified_at": "2026-12-07T03:58:48+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13646691": {
-      "title": "⭐【AIエンジニア・DBエンジニア】新規機能・サービスの開発(画像解析・感情解析・自然言語処理)業務案件⭐",
-      "keyword": "全体新着",
-      "priority": "高",
-      "notified_at": "2026-12-07T03:58:48+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13645848": {
-      "title": "【Figma／SP・PC】男性向けクリニック公式サイトの下層ページデザイン（1ページ3,000円×19ページ）",
-      "keyword": "Web制作グループ",
-      "priority": "高",
-      "notified_at": "2026-12-07T03:58:48+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13261590": {
-      "title": "【募集】システム開発が得意！なシステムエンジニアさん",
-      "keyword": "Web制作グループ",
-      "priority": "高",
-      "notified_at": "2026-12-07T03:58:48+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13642869": {
-      "title": "【Webデザイナー・コーダー募集】制作経験2年以上の方へ",
-      "keyword": "Web制作グループ",
-      "priority": "高",
-      "notified_at": "2026-12-07T03:58:48+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13645840": {
-      "title": "【空き時間で】SNS運用サポート★未経験OK",
-      "keyword": "Web制作グループ",
-      "priority": "高",
-      "notified_at": "2026-12-07T03:58:48+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13645796": {
-      "title": "【管理栄養士様募集】大手食品メーカーHP掲載・認知症予防の食事に関するWeb取材",
-      "keyword": "ビジネスグループ",
-      "priority": "高",
-      "notified_at": "2026-12-07T03:58:48+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13646465": {
-      "title": "【HP制作、LP制作、制作ディレクション経験者】のWebサイト制作者（フロントエンド／デザイナー）を募集します。",
-      "keyword": "LP",
-      "priority": "高",
-      "notified_at": "2026-12-07T03:58:48+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13643720": {
-      "title": "【業務委託】初めてのフリーランス歓迎｜事業会社のWeb・グラフィックデザイン案件（独立サポートあり）",
-      "keyword": "LP",
-      "priority": "高",
-      "notified_at": "2026-12-07T03:58:48+00:00"
-    },
     "https://crowdworks.jp/public/jobs/13646373": {
       "title": "【在宅・継続】店舗やサービスを紹介するLPのWebデザイン｜初めての実務案件にも",
       "keyword": "LP",
@@ -2999,6 +2939,66 @@
       "keyword": "ジャンル:業務自動化・AI活用/業務改善",
       "priority": "高",
       "notified_at": "2026-12-17T08:41:53+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13669024": {
+      "title": "【20代限定！】コスメ・スキンケアの魅力を届けるWebデザイン案件｜美容・コスメ好きさん歓迎｜初心者でもOK",
+      "keyword": "Web制作グループ",
+      "priority": "高",
+      "notified_at": "2026-12-17T15:24:13+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13669008": {
+      "title": "【20代歓迎】おひとりさま旅の「行ってみたい」をつくるInstagramデザイナー募集🧳",
+      "keyword": "Web制作グループ",
+      "priority": "高",
+      "notified_at": "2026-12-17T15:24:13+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13668955": {
+      "title": "【初心者さん歓迎🔰】カフェなどのInstagram告知画像デザイン｜在宅OK・継続あり",
+      "keyword": "Web制作グループ",
+      "priority": "高",
+      "notified_at": "2026-12-17T15:24:13+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13645648": {
+      "title": "女性求人サイト作成(デザイン性の高いLP)",
+      "keyword": "ランディングページ制作",
+      "priority": "高",
+      "notified_at": "2026-12-17T15:24:13+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13668908": {
+      "title": "【歯科医院】医療法人化に伴う名刺・診察券のデザイン制作依頼",
+      "keyword": "ホームページ",
+      "priority": "高",
+      "notified_at": "2026-12-17T15:24:13+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13645629": {
+      "title": "フォーム営業を行う営業向けのAI文言作成ツールのLP制作",
+      "keyword": "HTML・CSS",
+      "priority": "高",
+      "notified_at": "2026-12-17T15:24:13+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13668714": {
+      "title": "【5〜10万円】Claude Code・ChatGPTの業務自動化・トークン削減・運用改善",
+      "keyword": "GAS",
+      "priority": "高",
+      "notified_at": "2026-12-17T15:24:13+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13668723": {
+      "title": "【女性限定】スカッとする話の朗読ナレーター｜1本6,000円　★継続あり★",
+      "keyword": "スプレッドシート",
+      "priority": "高",
+      "notified_at": "2026-12-17T15:24:13+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13668954": {
+      "title": "【継続あり／1本5,000円】ショート動画広告の台本ライター募集｜企画・構成・セリフまで",
+      "keyword": "ChatGPT",
+      "priority": "高",
+      "notified_at": "2026-12-17T15:24:13+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13668699": {
+      "title": "【未経験OK】残業が続いた月に考えた、収入の柱を増やす理由💸 ͗ ͗",
+      "keyword": "ChatGPT",
+      "priority": "高",
+      "notified_at": "2026-12-17T15:24:13+00:00"
     }
   }
 }
