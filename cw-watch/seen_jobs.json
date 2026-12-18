@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://crowdworks.jp/public/jobs/13647564": {
-      "title": "【AIリサーチが得意な方へ】投稿の分析や企画立案までリードする運用メンバー募集",
-      "keyword": "ChatGPT",
-      "priority": "高",
-      "notified_at": "2026-12-07T14:38:14+00:00"
-    },
     "https://crowdworks.jp/public/jobs/13647604": {
       "title": "【継続案件】イラスト・アイコン中心のPowerPoint資料デザイン｜1枚800〜1,200円",
       "keyword": "AI",
@@ -2999,6 +2993,12 @@
       "keyword": "ホームページ制作",
       "priority": "高",
       "notified_at": "2026-12-18T19:41:22+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13671068": {
+      "title": "【コンペ】ペットケアブランド「THE ANIMAL ORGANICS」のギフト用ボックスデザイン制作",
+      "keyword": "LP",
+      "priority": "高",
+      "notified_at": "2026-12-18T23:06:57+00:00"
     }
   }
 }
