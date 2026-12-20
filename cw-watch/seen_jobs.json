@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://crowdworks.jp/public/jobs/13652445": {
-      "title": "Web掲載コンテンツの画像調整・登録補助",
-      "keyword": "全体新着",
-      "priority": "高",
-      "notified_at": "2026-12-09T12:38:01+00:00"
-    },
     "https://crowdworks.jp/public/jobs/13652440": {
       "title": "Web掲載に関わる画像編集・データ整備業務",
       "keyword": "全体新着",
@@ -2999,6 +2993,12 @@
       "keyword": "AI",
       "priority": "高",
       "notified_at": "2026-12-20T18:04:55+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13673218": {
+      "title": "宿泊施設の公式サイト制作（やどりプロジェクト）",
+      "keyword": "Web制作グループ",
+      "priority": "高",
+      "notified_at": "2026-12-20T21:29:04+00:00"
     }
   }
 }
