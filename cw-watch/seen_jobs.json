@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://crowdworks.jp/public/jobs/13661757": {
-      "title": "⭐【WordPress】住宅・建築系WebサイトのCMS入稿およびSEO記事制作・デザイン制作支援業務案件⭐",
-      "keyword": "Web制作グループ",
-      "priority": "高",
-      "notified_at": "2026-12-14T10:10:55+00:00"
-    },
     "https://crowdworks.jp/public/jobs/13661748": {
       "title": "⭐【WordPress】海外進出・コンテンツ展開支援企業におけるWeb制作業務案件⭐",
       "keyword": "Web制作グループ",
@@ -2999,6 +2993,12 @@
       "keyword": "ChatGPT",
       "priority": "高",
       "notified_at": "2026-12-23T16:30:55+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13613450": {
+      "title": "【在宅・副業OK・未経験可】Threadsの投稿・運用をお願いできる方を募集！長期継続歓迎",
+      "keyword": "AI",
+      "priority": "高",
+      "notified_at": "2026-12-23T21:30:34+00:00"
     }
   }
 }
