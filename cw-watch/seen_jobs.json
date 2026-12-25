@@ -1,101 +1,5 @@
 {
   "seen": {
-    "https://crowdworks.jp/public/jobs/13663740": {
-      "title": "【カフェ好きの方へ】お店の魅力を届けるInstagram運用「継続依頼あり」",
-      "keyword": "スプレッドシート",
-      "priority": "高",
-      "notified_at": "2026-12-15T07:36:29+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13662651": {
-      "title": "【在宅OK】フルリモートOK！未経験から始める事務サポート／将来的な独立も応援",
-      "keyword": "スプレッドシート",
-      "priority": "高",
-      "notified_at": "2026-12-15T07:36:29+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13664038": {
-      "title": "＼ChatGPTを使える方へ／投稿のネタ出しから深く関わるSNS分析メンバー募集",
-      "keyword": "ChatGPT",
-      "priority": "高",
-      "notified_at": "2026-12-15T07:36:29+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13663157": {
-      "title": "【ChatGPTが使えればOK】SNS投稿の企画や分析まで関わる運用メンバー募集",
-      "keyword": "ChatGPT",
-      "priority": "高",
-      "notified_at": "2026-12-15T07:36:29+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13662650": {
-      "title": "【長期歓迎】SNS・副業コミュニティの講師/メンター募集｜Discordでの学習サポート業務",
-      "keyword": "ChatGPT",
-      "priority": "高",
-      "notified_at": "2026-12-15T07:36:29+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13662560": {
-      "title": "【月額30〜35万円／代表直下】経営アシスタント・社長秘書｜リモート併用",
-      "keyword": "ChatGPT",
-      "priority": "高",
-      "notified_at": "2026-12-15T07:36:29+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13663238": {
-      "title": "【リモート可】社長直轄・事業推進アシスタント｜裁量大・自走できる方｜スタートアップでの就業経験やチームマネジメント経験歓迎",
-      "keyword": "ChatGPT",
-      "priority": "高",
-      "notified_at": "2026-12-15T07:36:29+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13662080": {
-      "title": "【継続・長期／原則リモート】AIエージェントを活用した不動産会社の業務効率化・自動化・社内IT構築・運用パートナー募集",
-      "keyword": "ChatGPT",
-      "priority": "高",
-      "notified_at": "2026-12-15T07:36:29+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13664100": {
-      "title": "⭐【AIツール開発】ECモール向けコンサル企業におけるAI分析ツール開発案件⭐",
-      "keyword": "AI",
-      "priority": "高",
-      "notified_at": "2026-12-15T07:36:29+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13664057": {
-      "title": "⭐【AI】AI領域におけるCTO候補orメンバークラス業務案件⭐",
-      "keyword": "AI",
-      "priority": "高",
-      "notified_at": "2026-12-15T07:36:29+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13664052": {
-      "title": "⭐【Typescript】自社受託案件の生成AI活用サービスにおける開発業務案件⭐",
-      "keyword": "AI",
-      "priority": "高",
-      "notified_at": "2026-12-15T07:36:29+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13664048": {
-      "title": "⭐【React・Vue.js】対話型AIデジタルヒューマンなど先進的開発業務案件⭐",
-      "keyword": "AI",
-      "priority": "高",
-      "notified_at": "2026-12-15T07:36:29+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13663985": {
-      "title": "⭐【TypeScript,React】AIを活用したHR領域の新規プロダクトにおける、フロント・バックエンドの0→1開発⭐",
-      "keyword": "AI",
-      "priority": "高",
-      "notified_at": "2026-12-15T07:36:29+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13661758": {
-      "title": "【成果次第で青天井】AI業務改革サービスの法人営業（新規開拓〜成約まで一気通貫）募集",
-      "keyword": "AI活用",
-      "priority": "高",
-      "notified_at": "2026-12-15T07:36:29+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13662902": {
-      "title": "【AI活用あり】Instagram関連（Threads）短文原稿作成・記録サポート",
-      "keyword": "AI活用",
-      "priority": "高",
-      "notified_at": "2026-12-15T07:36:29+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13658113": {
-      "title": "【ロゴデザイン募集】新しい日帰り貸切温泉ブランド「SPA LOUNGE YUEN」｜上質なプライベート空間と自然の心地よさを表現",
-      "keyword": "ジャンル:Webディレクション/LPディレクション",
-      "priority": "高",
-      "notified_at": "2026-12-15T07:36:29+00:00"
-    },
     "https://crowdworks.jp/public/jobs/13665711": {
       "title": "【月額15万円〜／月50時間目安】AIを活用した医療メディアのWebデザイン・図解制作｜継続依頼",
       "keyword": "全体新着",
@@ -2999,6 +2903,102 @@
       "keyword": "AI",
       "priority": "高",
       "notified_at": "2026-12-25T07:01:53+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13683328": {
+      "title": "【素材・見本あり】1年の思い出の振り返り方をテーマにしたInstagramフィード投稿作成🌿",
+      "keyword": "Web制作グループ",
+      "priority": "高",
+      "notified_at": "2026-12-25T14:41:11+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13683296": {
+      "title": "【20代社会人歓迎◎】1枚2,000円～｜未経験から始められる！Instagram投稿作成メンバー募集💖",
+      "keyword": "Web制作グループ",
+      "priority": "高",
+      "notified_at": "2026-12-25T14:41:11+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13683033": {
+      "title": "ジム×ピラティス系のホームページ制作",
+      "keyword": "Web制作グループ",
+      "priority": "高",
+      "notified_at": "2026-12-25T14:41:11+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13682925": {
+      "title": "CSSで画像に動きをつけれる方募集",
+      "keyword": "Web制作グループ",
+      "priority": "高",
+      "notified_at": "2026-12-25T14:41:11+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13682966": {
+      "title": "【急募｜約1時間で1万円＋交通費全額】40代・50代・60代の男性モデル募集｜未経験OK・セリフなし｜1/5(火)港区",
+      "keyword": "LP",
+      "priority": "高",
+      "notified_at": "2026-12-25T14:41:11+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13682868": {
+      "title": "財務分析・管理システム【黒字部】のロゴ製作をお願いします",
+      "keyword": "ランディングページ",
+      "priority": "高",
+      "notified_at": "2026-12-25T14:41:11+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13683169": {
+      "title": "【NARUTO好き大歓迎！】YouTube動画の編集者さんを大募集！AI編集歓迎／早期単価アップあり／ご自身のペースでOK！",
+      "keyword": "Web",
+      "priority": "高",
+      "notified_at": "2026-12-25T14:41:11+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13683162": {
+      "title": "手順通りにまとめるだけ！Webリサーチ・リスト化業務",
+      "keyword": "Web",
+      "priority": "高",
+      "notified_at": "2026-12-25T14:41:11+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13682979": {
+      "title": "【完全在宅・未経験OK】建築・不動産関連企業のWebリサーチ＆リスト作成｜Googleマップ・公式サイトを使用",
+      "keyword": "Webサイト",
+      "priority": "高",
+      "notified_at": "2026-12-25T14:41:11+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13661766": {
+      "title": "【フリーランスデビュー歓迎】UI/UXデザイナー｜AIプロダクト開発",
+      "keyword": "CSS",
+      "priority": "高",
+      "notified_at": "2026-12-25T14:41:11+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13682311": {
+      "title": "【自立したい人向け✨】カフェ巡り・朝活好き歓迎｜朝活コミュニティのInstagram運用",
+      "keyword": "Webディレクター",
+      "priority": "高",
+      "notified_at": "2026-12-25T14:41:11+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13661652": {
+      "title": "【謝礼1万円】IT・Web業界の転職経験者募集！キャリアインタビューに出演していただける方",
+      "keyword": "Webディレクター",
+      "priority": "高",
+      "notified_at": "2026-12-25T14:41:11+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13682935": {
+      "title": "企業情報リストアップ2612-1",
+      "keyword": "スプレッドシート",
+      "priority": "高",
+      "notified_at": "2026-12-25T14:41:11+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13683260": {
+      "title": "【ChatGPTリサーチができればOK】単発作業を脱却し企画・分析を担うメンバー募集",
+      "keyword": "ChatGPT",
+      "priority": "高",
+      "notified_at": "2026-12-25T14:41:11+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13683166": {
+      "title": "指定テンプレに沿って書くだけ！インタビュー記事執筆",
+      "keyword": "ChatGPT",
+      "priority": "高",
+      "notified_at": "2026-12-25T14:41:11+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13683266": {
+      "title": "【継続あり✨】冬のオフィスメイクのリール表紙デザイン🎬💄",
+      "keyword": "AI活用",
+      "priority": "高",
+      "notified_at": "2026-12-25T14:41:11+00:00"
     }
   }
 }
