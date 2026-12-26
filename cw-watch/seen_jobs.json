@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://crowdworks.jp/public/jobs/13667115": {
-      "title": "【Geminiを使ってAI活用スキルを伸ばす】旅行メディアのリサーチ業務｜プロンプト設計にも挑戦",
-      "keyword": "全体新着",
-      "priority": "高",
-      "notified_at": "2026-12-16T14:12:51+00:00"
-    },
     "https://crowdworks.jp/public/jobs/13666972": {
       "title": "エンタメ会社のコーポレートサイト作成",
       "keyword": "Web制作グループ",
@@ -2999,6 +2993,12 @@
       "keyword": "AI",
       "priority": "高",
       "notified_at": "2026-12-26T16:58:08+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13684734": {
+      "title": "【フルリモート】建築・不動産関連会社のWeb情報収集・一覧表作成 ",
+      "keyword": "全体新着",
+      "priority": "高",
+      "notified_at": "2026-12-26T23:59:42+00:00"
     }
   }
 }
