@@ -1,23 +1,5 @@
 {
   "seen": {
-    "https://crowdworks.jp/public/jobs/13665793": {
-      "title": "【継続依頼】転職エージェントの面談について、記事の執筆/継続案件",
-      "keyword": "Webサイト",
-      "priority": "高",
-      "notified_at": "2026-12-16T14:12:51+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13665512": {
-      "title": "【Webサイトリニューアル】海外キッズブランドを扱うファッションブランド「KALOS」｜デザイン・ECサイト構築",
-      "keyword": "Webサイト",
-      "priority": "高",
-      "notified_at": "2026-12-16T14:12:51+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13664454": {
-      "title": "【介護・福祉】人材紹介の求職者集客マーケティングメンター",
-      "keyword": "Webサイト",
-      "priority": "高",
-      "notified_at": "2026-12-16T14:12:51+00:00"
-    },
     "https://crowdworks.jp/public/jobs/13664839": {
       "title": "【業務委託】初めてのフリーランス歓迎｜複数SaaS共通の認証・ID基盤のRuby開発案件（独立サポートあり）",
       "keyword": "HTML",
@@ -2999,6 +2981,24 @@
       "keyword": "AI活用",
       "priority": "高",
       "notified_at": "2026-12-27T11:24:23+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13685711": {
+      "title": "【Instagram投稿作成 | グルメなど】学習コミュニティの魅力を伝えるSNSコンテンツ制作",
+      "keyword": "Web制作グループ",
+      "priority": "高",
+      "notified_at": "2026-12-27T17:27:59+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13685669": {
+      "title": "【AI活用OK✨】20代女性の仕事・転職・キャリアを発信するInstagram投稿制作！",
+      "keyword": "ビジネスグループ",
+      "priority": "高",
+      "notified_at": "2026-12-27T17:27:59+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13685615": {
+      "title": "４月に新規オープンする地域に愛される調剤薬局「海陽町ハートフル薬局」のロゴと看板のデザインをお願いしたいです",
+      "keyword": "AI",
+      "priority": "高",
+      "notified_at": "2026-12-27T17:27:59+00:00"
     }
   }
 }
