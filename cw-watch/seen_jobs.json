@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://crowdworks.jp/public/jobs/13664839": {
-      "title": "【業務委託】初めてのフリーランス歓迎｜複数SaaS共通の認証・ID基盤のRuby開発案件（独立サポートあり）",
-      "keyword": "HTML",
-      "priority": "高",
-      "notified_at": "2026-12-16T14:12:51+00:00"
-    },
     "https://crowdworks.jp/public/jobs/13666913": {
       "title": "【文字単価2円】洋服レンタルサービスに関するSEO記事ライティング【長期継続あり】",
       "keyword": "WordPress",
@@ -2999,6 +2993,12 @@
       "keyword": "AI",
       "priority": "高",
       "notified_at": "2026-12-27T17:27:59+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13686104": {
+      "title": "【ChatGPT操作でOK】料理教室などのネタ出しから投稿企画へ進むメンバー募集",
+      "keyword": "全体新着",
+      "priority": "高",
+      "notified_at": "2026-12-28T01:36:53+00:00"
     }
   }
 }
