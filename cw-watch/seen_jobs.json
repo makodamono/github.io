@@ -1,83 +1,5 @@
 {
   "seen": {
-    "https://crowdworks.jp/public/jobs/13667955": {
-      "title": "【フリーランス志望の20代会社員へ💻】ChatGPTを活用した業務効率化サポート募集！",
-      "keyword": "ChatGPT",
-      "priority": "高",
-      "notified_at": "2026-12-17T08:41:53+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13667810": {
-      "title": "【ChatGPTのリサーチ経験を活かす】パン屋などの企画に携わるAI運用メンバー募集",
-      "keyword": "ChatGPT",
-      "priority": "高",
-      "notified_at": "2026-12-17T08:41:53+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13667947": {
-      "title": "【高額・完全リモート】鹿児島(非都市)の方言を活かした読み上げ業務｜自宅で好きな時間に作業｜通話不要",
-      "keyword": "AI",
-      "priority": "高",
-      "notified_at": "2026-12-17T08:41:53+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13667920": {
-      "title": "⭐【Next.js】AI活用によるプロダクト開発業務案件⭐",
-      "keyword": "AI活用",
-      "priority": "高",
-      "notified_at": "2026-12-17T08:41:53+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13667804": {
-      "title": "【店舗運営管理体制の強化】大阪ミナミエリア・和食料理店のマネジメント業務、FC本部業務",
-      "keyword": "ジャンル:業務自動化・AI活用/業務改善",
-      "priority": "高",
-      "notified_at": "2026-12-17T08:41:53+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13669024": {
-      "title": "【20代限定！】コスメ・スキンケアの魅力を届けるWebデザイン案件｜美容・コスメ好きさん歓迎｜初心者でもOK",
-      "keyword": "Web制作グループ",
-      "priority": "高",
-      "notified_at": "2026-12-17T15:24:13+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13669008": {
-      "title": "【20代歓迎】おひとりさま旅の「行ってみたい」をつくるInstagramデザイナー募集🧳",
-      "keyword": "Web制作グループ",
-      "priority": "高",
-      "notified_at": "2026-12-17T15:24:13+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13668955": {
-      "title": "【初心者さん歓迎🔰】カフェなどのInstagram告知画像デザイン｜在宅OK・継続あり",
-      "keyword": "Web制作グループ",
-      "priority": "高",
-      "notified_at": "2026-12-17T15:24:13+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13645648": {
-      "title": "女性求人サイト作成(デザイン性の高いLP)",
-      "keyword": "ランディングページ制作",
-      "priority": "高",
-      "notified_at": "2026-12-17T15:24:13+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13668908": {
-      "title": "【歯科医院】医療法人化に伴う名刺・診察券のデザイン制作依頼",
-      "keyword": "ホームページ",
-      "priority": "高",
-      "notified_at": "2026-12-17T15:24:13+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13645629": {
-      "title": "フォーム営業を行う営業向けのAI文言作成ツールのLP制作",
-      "keyword": "HTML・CSS",
-      "priority": "高",
-      "notified_at": "2026-12-17T15:24:13+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13668714": {
-      "title": "【5〜10万円】Claude Code・ChatGPTの業務自動化・トークン削減・運用改善",
-      "keyword": "GAS",
-      "priority": "高",
-      "notified_at": "2026-12-17T15:24:13+00:00"
-    },
-    "https://crowdworks.jp/public/jobs/13668723": {
-      "title": "【女性限定】スカッとする話の朗読ナレーター｜1本6,000円　★継続あり★",
-      "keyword": "スプレッドシート",
-      "priority": "高",
-      "notified_at": "2026-12-17T15:24:13+00:00"
-    },
     "https://crowdworks.jp/public/jobs/13668954": {
       "title": "【継続あり／1本5,000円】ショート動画広告の台本ライター募集｜企画・構成・セリフまで",
       "keyword": "ChatGPT",
@@ -2999,6 +2921,84 @@
       "keyword": "AI",
       "priority": "高",
       "notified_at": "2026-12-29T02:33:36+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13687956": {
+      "title": "ホームページ制作",
+      "keyword": "Web制作グループ",
+      "priority": "高",
+      "notified_at": "2026-12-29T09:57:40+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13687947": {
+      "title": "【テンプレあり/初心者OK】カフェをテーマにしたInstagramフィード投稿作成☕️",
+      "keyword": "Web制作グループ",
+      "priority": "高",
+      "notified_at": "2026-12-29T09:57:40+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13620708": {
+      "title": "【長期依頼あり】昼と夜で異なる魅力を持つお店のホームページ制作をお願いします！",
+      "keyword": "Web制作グループ",
+      "priority": "高",
+      "notified_at": "2026-12-29T09:57:40+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13667907": {
+      "title": "⭐【WordPress/週2〜3日】クライアントのWebサイト修正・LP制作案件⭐",
+      "keyword": "Webサイト修正",
+      "priority": "高",
+      "notified_at": "2026-12-29T09:57:40+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13667887": {
+      "title": "⭐【Webディレクター】ヘルスケアアプリのグロース施策ディレクション業務案件⭐",
+      "keyword": "Webディレクター",
+      "priority": "高",
+      "notified_at": "2026-12-29T09:57:40+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13667941": {
+      "title": "1本：100,000円〜×月1～2本【広告素材撮影のディレクション】長期・継続依頼想定！",
+      "keyword": "制作ディレクション",
+      "priority": "高",
+      "notified_at": "2026-12-29T09:57:40+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13688054": {
+      "title": "【AI活用あり】Instagram関連（Threads）短文原稿作成・記録サポート｜20〜30代の読者向け",
+      "keyword": "スプレッドシート",
+      "priority": "高",
+      "notified_at": "2026-12-29T09:57:40+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13686948": {
+      "title": "【週末、ひとりでどこ行こう？🚃】街歩きと小さな旅のスポットを調べるSNSリサーチスタッフ募集",
+      "keyword": "スプレッドシート",
+      "priority": "高",
+      "notified_at": "2026-12-29T09:57:40+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13675543": {
+      "title": "【都内カフェ好き☕】東京のおしゃれなカフェの魅力を届けるInstagram運用スタッフ募集",
+      "keyword": "スプレッドシート",
+      "priority": "高",
+      "notified_at": "2026-12-29T09:57:40+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13687617": {
+      "title": "🌿 仕事へのやる気が出ない日に意識したいことについての記事ライターさん募集！！【20代向けメディア】",
+      "keyword": "ChatGPT",
+      "priority": "高",
+      "notified_at": "2026-12-29T09:57:40+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13687417": {
+      "title": "🎍 私のお正月の過ごし方♡新年の楽しみ方を発信するWebライター募集！",
+      "keyword": "ChatGPT",
+      "priority": "高",
+      "notified_at": "2026-12-29T09:57:40+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13688163": {
+      "title": "◆ベトナム語 スキル必須◆工業製品製造業　機械金属加工の解説動画に付けるベトナム語字幕と補足資料をネイティブチェックしてください",
+      "keyword": "AI",
+      "priority": "高",
+      "notified_at": "2026-12-29T09:57:40+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13687423": {
+      "title": "【経験5年以内の医療職の方へ】看護師・薬剤師・医療職の仕事やキャリアの悩みに寄り添うInstagram投稿制作！",
+      "keyword": "AI活用",
+      "priority": "高",
+      "notified_at": "2026-12-29T09:57:40+00:00"
     }
   }
 }
