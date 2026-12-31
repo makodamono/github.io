@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://crowdworks.jp/public/jobs/13645722": {
-      "title": "【業務委託】初めてのフリーランス歓迎｜グループ企業のWebサイト統合でCMSを開発・運用する案件（独立サポートあり）",
-      "keyword": "CSS",
-      "priority": "高",
-      "notified_at": "2026-12-19T13:31:45+00:00"
-    },
     "https://crowdworks.jp/public/jobs/13648635": {
       "title": "【既存顧客への紹介が可能な方優先】IT・AI・業務改善サービスの法人営業パートナー募集｜完全在宅",
       "keyword": "GAS",
@@ -2999,6 +2993,12 @@
       "keyword": "AI",
       "priority": "高",
       "notified_at": "2026-12-31T18:59:24+00:00"
+    },
+    "https://crowdworks.jp/public/jobs/13687562": {
+      "title": "YouTube動画(約15分×2本セット)の文字起こし",
+      "keyword": "LP修正",
+      "priority": "高",
+      "notified_at": "2026-12-31T23:59:54+00:00"
     }
   }
 }
